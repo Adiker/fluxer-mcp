@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "fluxer": {
+      "command": "/absolute/path/to/fluxer-mcp/.venv/bin/fluxer-mcp"
+    }
+  }
+}
